@@ -33,3 +33,13 @@
 - 活動列及報表操作按鈕保持單行排列，可橫向滑動查看。
 - 新增「管理活動」：可修改活動名稱／貨幣及刪除活動；至少保留一個活動，刪除前會確認。
 - 更新 Service Worker 快取版本；網頁標題仍維持 STALL POS ♡ v1.0。
+
+
+## Cloud shared-event links
+This build connects to the configured Supabase project using the publishable key.
+In the POS, select the event and tap **分享同步** to create/copy a private event link.
+Anyone with that link can operate the shared event. Shared event data is loaded from
+Supabase and refreshed on a short polling interval; local IndexedDB remains available
+for non-shared/local work. Revoke a link by running the matching
+`stall_pos_revoke_share` RPC with its token (the token is in the URL fragment after
+`#share=`). Keep the link private.
