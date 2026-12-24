@@ -1,0 +1,11 @@
+{
+  "name": "STALL POS",
+  "short_name": "STALL POS",
+  "description": "Pastel pink and white market POS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff9fb",
+  "theme_color": "#fff9fb",
+  "orientation": "any",
+  "icons": []
+}
