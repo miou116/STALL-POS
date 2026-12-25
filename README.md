@@ -47,3 +47,6 @@ for non-shared/local work. Revoke a link by running the matching
 
 ## Version 2.0
 This release updates the displayed app version to v2.0 and adds deletion controls for individual expense records.
+
+
+v2.2 新增：交易紀錄可永久刪除（包括已退款交易）。刪除前會要求確認；刪除後會同步至分享活動雲端資料。
