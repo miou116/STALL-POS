@@ -43,3 +43,7 @@ Supabase and refreshed on a short polling interval; local IndexedDB remains avai
 for non-shared/local work. Revoke a link by running the matching
 `stall_pos_revoke_share` RPC with its token (the token is in the URL fragment after
 `#share=`). Keep the link private.
+
+
+## Version 2.0
+This release updates the displayed app version to v2.0 and adds deletion controls for individual expense records.
